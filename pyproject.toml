@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chessdelta"
+version = "0.2.0"
+description = "Rank a chess player's most correctable weaknesses from their own games (Stockfish pass over a PGN export)."
+readme = "README.md"
+requires-python = ">=3.9"
+# python-chess is GPL-3.0-or-later, so this package is too.
+license = { text = "GPL-3.0-or-later" }
+dependencies = ["chess>=1.10", "pandas", "numpy", "tabulate"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+chessdelta = "chessdelta:main"
+
+[tool.setuptools]
+py-modules = ["chessdelta"]

@@ -1,0 +1,42 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2025.01.01"]
+[White "PlayerB"]
+[Black "PlayerA"]
+[Result "1-0"]
+[UTCDate "2025.01.01"]
+[UTCTime "10:00:00"]
+[WhiteElo "800"]
+[BlackElo "800"]
+[TimeControl "600"]
+[Termination "PlayerB won by checkmate"]
+[Link "https://www.chess.com/game/live/1001"]
+
+1. e4 {[%clk 0:09:58]} 1... e5 {[%clk 0:09:57]} 2. Bc4 {[%clk 0:09:55]} 2... Nc6 {[%clk 0:09:50]} 3. Qh5 {[%clk 0:09:50]} 3... Nf6 {[%clk 0:09:40]} 4. Qxf7# {[%clk 0:09:45]} 1-0
+
+[Event "Rated Rapid game"]
+[Site "https://lichess.org/abcd1234"]
+[Date "2025.01.02"]
+[White "PlayerA"]
+[Black "PlayerC"]
+[Result "0-1"]
+[UTCDate "2025.01.02"]
+[UTCTime "11:00:00"]
+[WhiteElo "800"]
+[BlackElo "800"]
+[TimeControl "600+0"]
+[Termination "Normal"]
+
+1. e4 {[%clk 0:09:58]} 1... e5 {[%clk 0:09:57]} 2. Qh5 {[%clk 0:09:55]} 2... Nc6 {[%clk 0:09:50]} 3. Qxe5+ {[%clk 0:09:50]} 3... Nxe5 {[%clk 0:09:45]} 4. d4 {[%clk 0:09:40]} 4... Nc6 {[%clk 0:09:30]} 0-1
+
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2025.01.03"]
+[White "PlayerA"]
+[Black "PlayerD"]
+[Result "1-0"]
+[TimeControl "1/86400"]
+[Link "https://www.chess.com/game/daily/2002"]
+
+1. e4 e5 1-0
+

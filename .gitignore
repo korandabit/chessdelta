@@ -1,0 +1,11 @@
+vendor/
+work/
+work_*/
+_original/
+__pycache__/
+*.log
+dist/
+*.egg-info/
+.pytest_cache/
+.prepublish-denylist
+build/
